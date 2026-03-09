@@ -1,0 +1,24 @@
+﻿sku,title,author,subject,schoolyear,elective_subject
+CHR-001,The Standard Book of Spells (Grade 1),Miranda Goshawk,Charms,1,false
+POT-005,The Book of Potions,Zygmunt Budge,Potions,1,false
+HOM-001,A History of Magic,Bathilda Bagshot,History of Magic,1,false
+DADA-002,The Dark Forces: A Guide to Self-Protection,Quentin Trimble,Defense Against the Dark Arts,1,false
+FLY-001,Quidditch Through the Ages,Kennilworthy Whisp,Flying,1,false
+HGY-002,One Thousand Magical Herbs and Fungi,Phyllida Spore,Herbology,1,false
+CHR-002,The Standard Book of Spells (Grade 2),Miranda Goshawk,Charms,2,false
+TRN-016,A Beginner's Guide to Transfiguration,Emeric Switch,Transfiguration,2,false
+DADA-003,DARK ARTS DEFENCE Basics for Beginners,Ministry of Magic,Defense Against the Dark Arts,2,false
+POT-016,Magical Draughts and Potions,Arsenius Jigger,Potions,2,false
+CHR-003,The Standard Book of Spells (Grade 3),Miranda Goshawk,Charms,3,false
+CMC-001,The Monster Book of Monsters,Edwardus Lima,Care of Magical Creatures,3,false
+DADA-004,Defence Against the Dark Arts,Galatea Merrythought,Defense Against the Dark Arts,3,false
+TRN-013,Intermediate Transfiguration,Emeric Switch,Transfiguration,3,false
+DIV-021,Unfogging the Future,Cassandra Vablatsky,Divination,3,true
+ARI-007,Numerology and Grammatica,Unknown,Arithmancy,3,true
+SAR-006,Ancient Runes Made Easy,Unknown,Study of Ancient Runes,3,true
+CHR-004,The Standard Book of Spells (Grade 4),Miranda Goshawk,Charms,4,false
+HOM-004,Magical Theory,Adalbert Waffling,History of Magic,4,false
+CMC-003,Fantastic Beasts and Where to Find Them,Newt Scamander,Care of Magical Creatures,4,false
+DIV-019,The Dream Oracle,inigo Imago,Divination,4,true
+ATM-001,A Brief History of Time,Stephen Hawking,Astronomy,4,true
+SAR-007,Advanced Rune Translation,Yuri Blishen,Study of Ancient Runes,4,true
